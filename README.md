@@ -4,6 +4,12 @@ An enterprise wants to restrict read, draft and payment requests by agent identi
 
 [![CI](https://github.com/HardikPaghdar/ai-agent-identity-permissions-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/HardikPaghdar/ai-agent-identity-permissions-gateway/actions)
 
+## Visual overview
+
+![Agent Identity Gateway workflow illustration](docs/screenshots/workflow-preview.svg)
+
+*Illustrative preview of supported workflow outcomes, not a captured browser screenshot.*
+
 ## Run locally
 
 ```bash
@@ -21,6 +27,8 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 Open http://127.0.0.1:8000 for the dashboard and /docs for interactive API documentation. Environment variables must be exported before starting; .env.example is a reference only.
 
 ## Architecture
+
+![${title} architecture](docs/architecture.svg)
 
 Browser → FastAPI → JWT validation and policy checks → in-memory audit
 
